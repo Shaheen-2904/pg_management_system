@@ -1,0 +1,12 @@
+.layout {
+  display: flex;
+  height: 100vh;
+  margin-left: 220px;
+  overflow: hidden;   /* prevents full page scroll */
+}
+
+.main-content {
+  flex: 1;
+  overflow-y: auto;   /* scroll only content area */
+  padding: 20px;
+}

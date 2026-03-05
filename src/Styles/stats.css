@@ -1,0 +1,17 @@
+#total-rooms,#available-rooms {
+    height: 200px;
+    width: 300px;
+    background-color: grey;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.stats-card {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}

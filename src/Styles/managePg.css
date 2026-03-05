@@ -1,0 +1,80 @@
+.manage-pgs-container {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.pg-card {
+  position: relative;
+  background: aliceblue;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid teal;
+}
+
+.edit-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  color: teal;
+}
+
+.edit-icon:hover {
+  color: darkblue;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+}
+
+.modal-content input {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+}
+
+.edit-buttons {
+  display: flex;
+  gap: 60px;
+  button {
+    width: 33%;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: teal;
+  }
+}
+
+.edit-pg-form input {
+  display: block;
+  margin-bottom: 5px;
+  width: 80%;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid teal;
+  margin-bottom: 15px;
+}
+
+
+.button-add-container {
+  display: flex;
+  justify-content: flex-end;}
